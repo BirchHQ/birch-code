@@ -10,5 +10,5 @@ contact_links:
     url: https://github.com/BirchHQ/birch-code/discussions/categories/ideas
     about: Propose and discuss ideas before they become tracked issues.
   - name: Website & downloads
-    url: https://www.getbirchcode.dev
+    url: https://www.birch.build
     about: Product website, downloads, and documentation.
