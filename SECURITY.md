@@ -6,7 +6,7 @@ Last reviewed: 1 October 2026.
 
 Security fixes are provided for the latest stable release and the latest published beta release of Birch for Windows and macOS. Older releases do not receive backports. Reports about older versions are still welcome: we will assess whether supported versions are affected.
 
-Use Birch's **Check for updates** command to check your installed version, or download the latest installer from the [official website](https://www.getbirchcode.dev/). Follow the affected and fixed versions in each [security advisory](https://github.com/BirchHQ/birch-code/security/advisories); do not assume an update has already been installed.
+Use Birch's **Check for updates** command to check your installed version, or download the latest installer from the [official website](https://www.birch.build/). Follow the affected and fixed versions in each [security advisory](https://github.com/BirchHQ/birch-code/security/advisories); do not assume an update has already been installed.
 
 ## Reporting a vulnerability
 
@@ -37,7 +37,7 @@ We normally coordinate disclosure after a tested, signed fix is available. We wi
 
 ## Scope
 
-Reports are welcome for Birch desktop and CLI, official Birch agent plugins, and Birch-controlled product configuration and distribution infrastructure. The covered web hosts are www.getbirchcode.dev (website), docs.getbirchcode.dev (documentation), and updates.getbirchcode.dev (update distribution). Examples include:
+Reports are welcome for Birch desktop and CLI, official Birch agent plugins, and Birch-controlled product configuration and distribution infrastructure. The covered web hosts are www.birch.build (website), docs.birch.build (documentation), and updates.birch.build (update distribution), and their earlier names on getbirchcode.dev. Examples include:
 
 - Disclosure of API keys, integration credentials, private code, or session data, including through logs or telemetry.
 - Bypass of Birch's credential-store protections or of a permission boundary actually enforced by Birch.
