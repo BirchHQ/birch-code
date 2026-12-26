@@ -6,7 +6,7 @@ Birch is a desktop Git client built around a worktree-oriented workflow: every t
 
 ## Download
 
-Birch runs on **Windows 10/11 (x64)** and **macOS 11+** (Apple Silicon and Intel). Builds are self-contained — no .NET runtime installation required.
+Birch runs on **Windows 10/11 (x64)** and **macOS 15+** (Apple Silicon and Intel). Builds are self-contained — no .NET runtime installation required.
 
 | Platform | Download |
 |---|---|
